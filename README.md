@@ -1,2 +1,2 @@
 My personal website!
-Hosted at: https://jivespark.github.io/website/index.html
+Hosted at: https://bencetopa.dino.icu
